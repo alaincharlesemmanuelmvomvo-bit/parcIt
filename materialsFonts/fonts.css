@@ -1,0 +1,52 @@
+/*
+ * Material Symbols Outlined — police variable locale.
+ * Fichier : MaterialSymbolsOutlined[FILL,GRAD,opsz,wght].ttf (même dossier).
+ *
+ * Axes de la police :
+ *   FILL  0 à 1      0 = contour, 1 = plein
+ *   wght  100 à 700  graisse (déclarée aussi via font-weight)
+ *   GRAD  -50 à 200  grade (finesse optique)
+ *   opsz  20 à 48    taille optique
+ *
+ * Valeurs par défaut identiques à la feuille Google (contour, graisse 400),
+ * afin de ne pas modifier le rendu actuel des icônes.
+ * Pour un cas précis, surcharger les variables sur l'élément :
+ *   style="--ms-fill: 1; --ms-wght: 600; --ms-grad: 0; --ms-opsz: 40"
+ */
+
+@font-face {
+    font-family: "Material Symbols Outlined";
+    font-style: normal;
+    font-weight: 100 700;
+    font-display: block;
+    src: url("MaterialSymbolsOutlined[FILL,GRAD,opsz,wght].ttf") format("truetype");
+}
+
+.material-symbols-outlined {
+    --ms-fill: 0;
+    --ms-wght: 400;
+    --ms-grad: 0;
+    --ms-opsz: 24;
+
+    font-family: "Material Symbols Outlined", sans-serif;
+    font-style: normal;
+    font-weight: normal;
+    font-size: 24px;
+    line-height: 1;
+    letter-spacing: normal;
+    text-transform: none;
+    white-space: nowrap;
+    word-wrap: normal;
+    direction: ltr;
+    display: inline-block;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-feature-settings: "liga";
+    -webkit-font-feature-settings: "liga";
+    font-optical-sizing: none;
+    font-variation-settings:
+        "FILL" var(--ms-fill),
+        "wght" var(--ms-wght),
+        "GRAD" var(--ms-grad),
+        "opsz" var(--ms-opsz);
+}
